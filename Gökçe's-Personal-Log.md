@@ -1,1 +1,5 @@
-Gökçe's Personal Log
+| Task 	| # of Issue 	| Planned Time 	| Spent Time 	|
+|------	|------------	|--------------	|------------	|
+|      	|            	|              	|            	|
+|      	|            	|              	|            	|
+|      	|            	|              	|            	|
