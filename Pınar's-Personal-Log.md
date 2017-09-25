@@ -1,4 +1,4 @@
-| Task 	| # of Issue 	| Planned Time 	| Spent Time 	|
+| Task 	| # of Issue 	| Planned Time 	| Time Spent 	|
 |------	|------------	|--------------	|------------	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
