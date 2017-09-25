@@ -1,1 +1,5 @@
-Batuhan's Personal Log
+| Task 	| # of Issue 	| Planned Time 	| Time Spent 	|
+|------	|------------	|--------------	|------------	|
+|      	|            	|              	|            	|
+|      	|            	|              	|            	|
+|      	|            	|              	|            	|
