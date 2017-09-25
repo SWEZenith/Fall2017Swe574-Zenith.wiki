@@ -1,0 +1,1 @@
+Bülent's Personal Log
