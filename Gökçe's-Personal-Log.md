@@ -1,0 +1,1 @@
+Gökçe's Personal Log
