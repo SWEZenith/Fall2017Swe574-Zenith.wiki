@@ -50,3 +50,39 @@ This tool allows users locate little yellow squares of digital paper anywhere in
 ### **Sharedcopy**
 
 This tool allows users to bookmark and annotate web service. It allows users to save a web page and annotate it the way they want via adding comments in text boxes or highlighting important parts. It also has a social ingredient in it in that users can share their annotated content with each other.
+
+### **JIRA Capture**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/retinaannotate.png)
+
+JIRA is a commonly used issue tracking software, vreated by Atlassian. Capture is a tool offered by JIRA. With Capture, one can add testing and review actions on top of annotations and it is also possible to create issues in JIRA. The issues created as annotations by Capture can be sorted, prioritized and tracked by the team. 
+
+### **BugHerd**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/BugHerd.png)
+
+The annotations added by using BugHerd can be filed as issues and be tracked by the team members. BugHerd is installed as an extension to browser and adds screen shots for the annotations automatically. BugHerd also sends notifications to the team members to make it possible for them to track and manage the issues. It also provides a task board where all the annotations can be organized. 
+
+### **PageProofer**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/pageproofer.jpg)
+
+PageProofer acts as a virtual sticky note on the website. The team members can annotate and add feedbacks to the created annotations. These annotations created by PageProofer can be given priorities and be assigned to team members. One downside with PageProofer can be that it can only work as embeeded into the HTML code.  
+
+### **UserSnap**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/usersnap.png)
+
+UseSnap lets user capture the screen and annotate on the captures. It also can be used as a bug tracking and feedback tool. UserSnap has wide range of integrations available, such as Trello and Slack integration. Annotations created by using UserSnap can be assigned to team members and given priorities. 
+
+### **ZipBoard**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/zipBoard-Reviewboard.png)
+
+ZipBoard enables adding annotations just by entering the URL to the website. All team members can annotate in collaboration, then track these annotations as issues and assign them to team members. Tags and priorities can be added to the annotations created by using ZipBoard. ZipBoard also has a wide range of integrations available, such as JIRA and Slack integrations. 
+
+### **Diigo**
+
+![](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/blob/master/resources/screenshot-diigo-2.png)
+
+Diigo provides a personal library that all annotations on websites and PDF can be saved while browsing. These annotations can then be sharedi bookmarked and archived. Diigo works as an extension and offers business plans where collaboration features available. 
