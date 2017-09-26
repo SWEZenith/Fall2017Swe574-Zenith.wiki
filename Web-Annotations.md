@@ -40,7 +40,7 @@ There exist various types of web annotation tools. Some of them are listed in be
  
 ### **Bounce**
 
-To start using it, user is required to enter URL of a webpage and Bounce will then create an image of it allowing you thus to add text and annotate it. Also, users can be able to share their annotated content via a unique URL.
+To start using it, user is required to enter URL of a webpage and Bounce will then create an image of it allowing you thus to add text and annotate it. Also, users can be able to share their annotated content via a unique URL. Here is the [bounceapp link](https://www.bounceapp.com/) for demo use.
 
 ### **MyStickies**
 
