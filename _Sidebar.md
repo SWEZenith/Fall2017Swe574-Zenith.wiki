@@ -1,6 +1,7 @@
 * [Home](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/wiki)
 * [Web Annotations](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/wiki/Web-Annotations)
 * [Requirements](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/wiki/Requirements)
+   * [Elicitation Questions](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Elicitation-Questions)
 * [Personal Logs]()
    * [Bülent's Personal Log](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/wiki/B%C3%BClent's-Personal-Log)
    * [Gökçe's Personal Log](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/wiki/G%C3%B6k%C3%A7e's-Personal-Log)
