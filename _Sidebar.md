@@ -1,3 +1,4 @@
+![](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/zenith-logo.png)
 * [Home](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki)
 * [Web Annotations](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Web-Annotations)
 * [Requirements](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Requirements)
