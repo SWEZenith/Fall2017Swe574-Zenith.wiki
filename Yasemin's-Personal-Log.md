@@ -1,9 +1,14 @@
 | Task 	| # of Issue 	| Planned Time 	| Time Spent 	|
 |------	|------------	|--------------	|------------	|
-|Web Annotations Research|6|3|1|
-|Create a draft requirement document for the team|7 |60|60|
-|Meeting Notes for 03.10.2017 |   20         	|      5        	|      15      	|
-|Mockups: Annotating content with text      	|      11      	|       15       	|30            	|
-|Mockups: Annotating content with image     	|     12       	|  15            	|      30      	|
+|Web Annotations Research                        |[#6](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/6) |3 |1 |
+|Create a draft requirement document for the team|[#7](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/7) |60|60|
+|Meeting Notes for 03.10.2017                    |[#20](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/20)|5 |15|
+|Mockups: Annotating content with text      	 |[#11](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/11)|15|30|
+|Mockups: Annotating content with image     	 |[#12](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/12)|15|30|
+|                                                |   |  |  |
+|                                                |   |  |  |
+|                                                |   |  |  |
+|                                                |   |  |  |
+|                                                |   |  |  |
 
 
