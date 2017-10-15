@@ -4,7 +4,7 @@
 |Web Annotations research      	|     [#2](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/issues/2)       	|         3 hours     	|   3 hours         	|
 |Library Research for Image Annotation in Android      	|   [#18](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/18)         	|     2 hours         	|      2 hours      	|
 |System Design|    [#25](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/25)        	|      2 hours        	|     2 hours       	|
-|      	|            	|              	|            	|
+| Created wiki page of requirements     	|   [#8](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/8)         	|    0.25 hours          	|   0.25 hours         	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
