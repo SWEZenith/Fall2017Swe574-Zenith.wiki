@@ -3,7 +3,7 @@
 |Repository configuration      	|  [#1](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/issues/1)          	|        1 hour      	|   1 hour         	|
 |Web Annotations research      	|     [#2](https://github.com/bulentrahimkazanci/Fall2017Swe574-Zenith/issues/2)       	|         3 hours     	|   3 hours         	|
 |Library Research for Image Annotation in Android      	|   [#18](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/18)         	|     2 hours         	|      2 hours      	|
-|      	|            	|              	|            	|
+|System Design|    [#25](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/25)        	|      2 hours        	|     2 hours       	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
