@@ -29,3 +29,9 @@ The multi-tier approach provides variety of advantages to system and these posit
 Model-View-Controller(MVC) design pattern will be implemented during system development since separated  presentation is essence of MVC; that is, separated presentation makes separation between domain and presentation clearly. Therefore, it is suitable choice for multi-tier architecture. View part of MVC will represent presentation tier of multi-tier architecture, controller is equals to middle-tier and finally model part is highly connected to database. Ultimately, structure model of application will look like as following figure abstractly.
 
 ![Structure Model](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/structure-model.png)
+
+## 1.3. Use Case Diagram
+
+Use Case diagram for agent "User" is depicted by means of its role in the system in below:
+
+![Use Case Diagram](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/UseCase_User.PNG)
