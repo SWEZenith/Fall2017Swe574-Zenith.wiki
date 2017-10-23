@@ -6,7 +6,7 @@
 |System Design|    [#25](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/25)        	|      2 hours        	|     2 hours       	|
 | Created wiki page of requirements     	|   [#8](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/8)         	|    0.25 hours          	|   0.25 hours         	|
 |   Creation of Client Application Infrastructure   	| [#29](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/29)           	|     3  hours       	|        3 hours   	|
-|      	|            	|              	|            	|
+|    PoC of an Example Workflow  	|    [#30](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/30)        	|       3 hours       	|      3 hours      	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
