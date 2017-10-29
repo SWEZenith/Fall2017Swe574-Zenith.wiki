@@ -32,6 +32,8 @@ Model-View-Controller(MVC) design pattern will be implemented during system deve
 
 ## 1.3. Class Diagram
 
+In respect of system structure model, class design also follows basic principles. Controller classes will communicate with database with repository classes and handover data transfer objects throughout the system. 
+
 ![Structure Model](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/diagrams/classDiagram.png)
 
 
