@@ -18,6 +18,9 @@
 
 ***
 
+### Advanced search is like this:
+![](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/mockups/advancedSearch.PNG)
+
 ### Users can create two types of content (text and image) when they click "New Content" button in the home page.
 ![](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/mockups/Create%20Content.png)
 
