@@ -10,7 +10,7 @@
 |Mockups: Annotating content with image     	 |[#12](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/12)|15|30|
 |Add Mockup images to repo and to wiki                                                |[#31](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/31)   |15  |30  |
 |Wiki page for Setup Dev Environment-API                                                |[#35](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/35)   |15  |15  |
-|                                                |   |  |  |
+|API Design                                                |[#33](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/33)   |2  |3  |
 |                                                |   |  |  |
 |                                                |   |  |  |
 
