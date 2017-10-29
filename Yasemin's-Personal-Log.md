@@ -9,7 +9,7 @@
 |Mockups: Annotating content with text      	 |[#11](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/11)|15|30|
 |Mockups: Annotating content with image     	 |[#12](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/12)|15|30|
 |Add Mockup images to repo and to wiki                                                |[#31](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/31)   |15  |30  |
-|Wiki page for Setup Dev Environment-API                                                |[35](https://github.com/SWEZenith/Living-History-API/wiki/How-to:-Dev-Environment-Setup)   |15  |15  |
+|Wiki page for Setup Dev Environment-API                                                |[#35](https://github.com/SWEZenith/Living-History-API/wiki/How-to:-Dev-Environment-Setup)   |15  |15  |
 |                                                |   |  |  |
 |                                                |   |  |  |
 |                                                |   |  |  |
