@@ -30,6 +30,7 @@ Model-View-Controller(MVC) design pattern will be implemented during system deve
 
 ![Structure Model](https://github.com/SWEZenith/Fall2017Swe574-Zenith/blob/master/resources/structure-model.png)
 
-## Database Design
+## 1.3. Database Design
+
 
  
