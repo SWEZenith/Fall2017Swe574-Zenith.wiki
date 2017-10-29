@@ -5,6 +5,7 @@
 * [Requirements](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Requirements)
 * [Design]()
    * [Mockups](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Mockups)
+   * [Use Case Diagram](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Use-Case-Diagram)
    * [System Design](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/System-Design)
 * [Meeting Notes]()
    * [03.10.2017](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Meeting-Notes:-03.10.2017)
