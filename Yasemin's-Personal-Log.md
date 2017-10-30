@@ -10,7 +10,11 @@
 |Mockups: Annotating content with image     	 |[#12](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/12)|15|30|
 |Add Mockup images to repo and to wiki                                                |[#31](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/31)   |15  |30  |
 |Wiki page for Setup Dev Environment-API                                                |[#35](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/35)   |15  |15  |
-|API Design                                                |[#33](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/33)   |2  |3  |
+|API Design                                                |[#33](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/33)   |120  |180  |
+|Class Diagram                                   |[#34](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/34)   |1  |1  |
+|Implement Annotation validator                                                |[#14-API](https://github.com/SWEZenith/Living-History-API/issues/14)   |120  |60  |
+|Convert annotation types to enums                                                |[#8-API](https://github.com/SWEZenith/Living-History-API/issues/8)   | 5 | 5 |
+| /test endpoint should be replaced by /api/v1/test                                               |[#11-API](https://github.com/SWEZenith/Living-History-API/issues/11)   |5  | 5 |
 |                                                |   |  |  |
 |                                                |   |  |  |
 
