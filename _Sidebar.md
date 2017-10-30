@@ -9,6 +9,7 @@
    * [System Design](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/System-Design)
 * [Meeting Notes]()
    * [03.10.2017](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Meeting-Notes:-03.10.2017)
+   * [28.10.2017](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/Meeting-Notes:-28.10.2017)
 * [Personal Logs]()
    * [Bülent's Personal Log](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/B%C3%BClent's-Personal-Log)
    * [Gökçe's Personal Log](https://github.com/SWEZenith/Fall2017Swe574-Zenith/wiki/G%C3%B6k%C3%A7e's-Personal-Log)
