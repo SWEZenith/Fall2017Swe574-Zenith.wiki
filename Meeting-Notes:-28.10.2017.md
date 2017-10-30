@@ -20,5 +20,5 @@
 
 ### Action Items
 * Task sharing is done for new/remaining tasks
-* We should split up and do tasks parallel to increase the pace.
-* Maybe some refactoring in Project plan
+* We should split up and do tasks parallel to increase the pace
+* Maybe some refactoring is needed for project plan
