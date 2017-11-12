@@ -11,7 +11,7 @@
 |   Authentication Implementation on API   	|   [#37](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/37)         	|       3 hours       	|     3 hours       	|
 |   Navigation Logic Implementation   	|       [#43](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/43)     	|    1 hour          	|       1 hour     	|
 |  Content Creation Page Implementation    	|     [#42](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/42)       	|      0.16 hour        	|      0.16 hour      	|
-|      	|            	|              	|            	|
+|   Text Annotation Creation Page Implementation   	|      [#44](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/44)      	|     3 hours         	|      3 hours      	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
 |      	|            	|              	|            	|
