@@ -26,3 +26,4 @@
 |Display annotations on content |[#58](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/58)		 | 3 hours | 3 hours |
 |To show location in content detail page|[#64](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/64) | 1 hour  | 1 hour  |
 |Automatize Build Process of Making Mobile App. Shippable|[#68](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/68)| 3 hours | 3 hours |
+|Search feature improvement |[#70](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/70)| 3 hours| 3hours|
