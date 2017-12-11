@@ -16,13 +16,13 @@
 |How to use protocols as IRI and LDP?|[#22](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/22)	 | 1 hour   | 1hour   |
 |How to store annotations?		|[#23](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/23)         | 2 hours	| 2 hours |
 |GitHub Functionality Practices |[#26](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/26)		 | .30 hour | .30 hour |
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
-|      	|            	|              	|            	|
+|Mobile Project Practice (Text/Image Selector)|[#28](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/28) | 2 hours | 2 hours |
+|Wiki page for setup dev environment - client|[#36](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/36)  | 1 hour  | 1 hour  |
+|Text Content Creation Page 	|[#40](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/40)		 | 3 hours | 3 hours |
+|Image Annotation Creation Page on Client |[#50](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/50)| 3 hours| 3 hours |
+|Annotation Detail Page      	|[#51](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/51)		 | 3 hours | 3 hours |
+|Search functionality should be implemented|[#56](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/56)| 4 hours | 4 hours |
+|Annotation creation      		|[#57](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/57)		 | 4 hours | 4 hours |
+|Display annotations on content |[#58](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/58)		 | 3 hours | 3 hours |
+|To show location in content detail page|[#64](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/64) | 1 hour  | 1 hour  |
+|Automatize Build Process of Making Mobile App. Shippable|[#68](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/68)| 3 hours | 3 hours |
