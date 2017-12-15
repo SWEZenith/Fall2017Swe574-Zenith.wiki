@@ -30,3 +30,4 @@
 |Annotations should be searchable|[#69](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/69)|2 hours| 2 hours|
 |Annotation should have motivation property|[#74](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/74)| 30 min.| 30 min.|
 |To not show stories not having location value|[#73](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/73)| 10 min. | 10 min.|
+|Image Annotation Shifting Issue|[#72](https://github.com/SWEZenith/Fall2017Swe574-Zenith/issues/72)| 10 min. | 10 min.|
